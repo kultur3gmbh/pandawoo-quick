@@ -75,7 +75,16 @@ final class PandaWoo_Quick_Core {
 		if ( ! wp_script_is( 'wc-qrcode', 'registered' ) && function_exists( 'WC' ) && WC() ) {
 			wp_register_script( 'wc-qrcode', WC()->plugin_url() . '/assets/js/jquery-qrcode/jquery.qrcode.min.js', array( 'jquery' ), defined( 'WC_VERSION' ) ? WC_VERSION : PANDAWOO_QUICK_VERSION, true );
 		}
-		wp_enqueue_script( 'pandawoo-quick', PANDAWOO_QUICK_URL . 'assets/app.js', array( 'jquery', 'wc-qrcode' ), PANDAWOO_QUICK_VERSION, true );
+		wp_enqueue_script( 'panda-rich-text', PANDAWOO_QUICK_URL . 'assets/panda-rich-text.js', array( 'jquery' ), PANDAWOO_QUICK_VERSION, true );
+		if ( function_exists( 'wp_get_global_settings' ) ) {
+			$panda_fonts = wp_get_global_settings( array( 'typography', 'fontFamilies', 'theme' ) );
+			$panda_names = array();
+			foreach ( (array) $panda_fonts as $panda_font ) {
+				if ( ! empty( $panda_font['fontFamily'] ) ) $panda_names[] = trim( explode( ',', $panda_font['fontFamily'] )[0], " \"'" );
+			}
+			wp_add_inline_script( 'panda-rich-text', 'window.PandaEditorFonts=' . wp_json_encode( $panda_names, JSON_HEX_TAG | JSON_HEX_AMP ) . ';', 'before' );
+		}
+		wp_enqueue_script( 'pandawoo-quick', PANDAWOO_QUICK_URL . 'assets/app.js', array( 'jquery', 'wc-qrcode', 'panda-rich-text' ), PANDAWOO_QUICK_VERSION, true );
 		wp_localize_script( 'pandawoo-quick', 'PANDAWOO_QUICK', array(
 			'ajaxUrl' => admin_url( 'admin-ajax.php' ),
 			'appUrl' => self::app_url(),
