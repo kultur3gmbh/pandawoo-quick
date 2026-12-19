@@ -548,3 +548,9 @@ msgstr ""
 #: includes/class-pandawoo-quick-core.php:181
 msgid "You do not have permission to use PandaWoo Quick."
 msgstr ""
+
+msgid "The eraser clears pasted formatting from product descriptions while preserving paragraphs, line breaks and placeholders."
+msgstr ""
+
+msgid "View changelog"
+msgstr ""

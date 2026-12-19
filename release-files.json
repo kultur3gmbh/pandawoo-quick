@@ -66,5 +66,73 @@
       "3f280ff60971f93d9998dfe073615e17101d86383b6f98aea9d44f7b553594f4",
       []
     ]
+  },
+  "quick-v0.5.4": {
+    "pandawoo-quick-0.5.4-wordpress-org.zip": [
+      "71ef2b18b2bba80893b2ded97a4ca449f5bcf3691117f7b31971694949e19d21",
+      [
+        "pandawoo-quick/LICENSE",
+        "pandawoo-quick/README.md",
+        "pandawoo-quick/assets/app.css",
+        "pandawoo-quick/assets/app.js",
+        "pandawoo-quick/assets/guide-android-finished.svg",
+        "pandawoo-quick/assets/guide-android-install.svg",
+        "pandawoo-quick/assets/guide-generic.svg",
+        "pandawoo-quick/assets/guide-ios-add.svg",
+        "pandawoo-quick/assets/guide-ios-finished.svg",
+        "pandawoo-quick/assets/guide-ios-home.svg",
+        "pandawoo-quick/assets/guide-ios-share.svg",
+        "pandawoo-quick/assets/guide-ios-webapp.svg",
+        "pandawoo-quick/assets/panda-rich-text.js",
+        "pandawoo-quick/assets/pandawoo-quick-app-icon-192.png",
+        "pandawoo-quick/assets/pandawoo-quick-app-icon-512.png",
+        "pandawoo-quick/assets/pandawoo-quick-header-96.png",
+        "pandawoo-quick/assets/pandawoo-quick-icon-mark.svg",
+        "pandawoo-quick/assets/pandawoo-quick-mascot-transparent.png",
+        "pandawoo-quick/includes/class-pandawoo-quick-core.php",
+        "pandawoo-quick/languages/pandawoo-quick.pot",
+        "pandawoo-quick/pandawoo-quick.php",
+        "pandawoo-quick/readme.txt"
+      ]
+    ],
+    "pandawoo-quick-0.5.4.zip": [
+      "6c3fcc2c6071103edcc91d262b388b3aba2437bb48ffedb381622c343702752b",
+      [
+        "pandawoo-quick/LICENSE",
+        "pandawoo-quick/README.md",
+        "pandawoo-quick/assets/app.css",
+        "pandawoo-quick/assets/app.js",
+        "pandawoo-quick/assets/guide-android-finished.svg",
+        "pandawoo-quick/assets/guide-android-install.svg",
+        "pandawoo-quick/assets/guide-generic.svg",
+        "pandawoo-quick/assets/guide-ios-add.svg",
+        "pandawoo-quick/assets/guide-ios-finished.svg",
+        "pandawoo-quick/assets/guide-ios-home.svg",
+        "pandawoo-quick/assets/guide-ios-share.svg",
+        "pandawoo-quick/assets/guide-ios-webapp.svg",
+        "pandawoo-quick/assets/panda-rich-text.js",
+        "pandawoo-quick/assets/pandawoo-quick-app-icon-192.png",
+        "pandawoo-quick/assets/pandawoo-quick-app-icon-512.png",
+        "pandawoo-quick/assets/pandawoo-quick-header-96.png",
+        "pandawoo-quick/assets/pandawoo-quick-icon-mark.svg",
+        "pandawoo-quick/assets/pandawoo-quick-mascot-transparent.png",
+        "pandawoo-quick/includes/class-panda-public-bootstrap.php",
+        "pandawoo-quick/includes/class-panda-public-updater.php",
+        "pandawoo-quick/includes/class-pandawoo-quick-core.php",
+        "pandawoo-quick/languages/pandawoo-quick-de_CH.mo",
+        "pandawoo-quick/languages/pandawoo-quick-de_CH.po",
+        "pandawoo-quick/languages/pandawoo-quick-de_DE.mo",
+        "pandawoo-quick/languages/pandawoo-quick-de_DE.po",
+        "pandawoo-quick/languages/pandawoo-quick-de_DE_formal.mo",
+        "pandawoo-quick/languages/pandawoo-quick-de_DE_formal.po",
+        "pandawoo-quick/languages/pandawoo-quick.pot",
+        "pandawoo-quick/pandawoo-quick.php",
+        "pandawoo-quick/readme.txt"
+      ]
+    ],
+    "pandawoo-quick-update.json": [
+      "493f4ea204772f37ab21a1cd91330b65b31110dafff9aa9286371934da7f627e",
+      []
+    ]
   }
 }

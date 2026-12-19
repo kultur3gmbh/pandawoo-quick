@@ -1,8 +1,8 @@
 {
   "slug": "pandawoo-quick",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "requires": "6.4",
   "requires_php": "7.4",
   "tested": "7.1",
-  "sha256": "587b95e33847a22e4d5b7a2b578ab49cdefa6bf46a2a667a046e0e5313795d53"
+  "sha256": "6c3fcc2c6071103edcc91d262b388b3aba2437bb48ffedb381622c343702752b"
 }
